@@ -1,7 +1,4 @@
-:imagesdir: ../assets/images
-
-[#maas_introduction]
-= Introduction: The Hidden Cost of Infrastructure-as-a-Service
+# Introduction: The Hidden Cost of Infrastructure-as-a-Service
 
 When infrastructure is self-service with no clear guardrails in place, problems can quickly emerge:
 
@@ -11,10 +8,13 @@ When infrastructure is self-service with no clear guardrails in place, problems 
 - Infrastructure costs escalate without clear accountability
 - Developers need model access, not GPU management complexity
 
-[.bordershadow]
-image::iaas.png[width="50%"]
+<div class="bordershadow">
 
-== Models-as-a-Service: A Better Abstraction for AI at Scale
+![IaaS challenges](images/iaas.png ':size=50%')
+
+</div>
+
+## Models-as-a-Service: A Better Abstraction for AI at Scale
 
 To address these challenges as a platform engineer, you will design a centralized, reusable, and secure model-serving layer:
 
@@ -38,9 +38,12 @@ To address these challenges as a platform engineer, you will design a centralize
 * GPU resources are pooled and shared across the organization
 * Eliminates waste while ensuring fair access and cost control
 
-[.bordershadow]
-image::maas.png[width="50%"]
+<div class="bordershadow">
 
-== Module 1 Goals: Step into the Developer role.
+![MaaS architecture](images/maas.png ':size=50%')
 
-In this first module, you will take your first step into the role of a developer. You will access your OpenShift web console and get access to your model credentials that have been set up through a Models-as-a-Service interface. 
+</div>
+
+## Module 1 Goals: Step into the Developer role.
+
+In this first module, you will take your first step into the role of a developer. You will access your OpenShift web console and get access to your model credentials that have been set up through a Models-as-a-Service interface.

@@ -1,7 +1,6 @@
-:imagesdir: ../assets/images
-= Private Model as a Service - A Practical Introduction with Red Hat AI
+# Private Model as a Service - A Practical Introduction with Red Hat AI
 
-== Welcome to the Workshop
+## Welcome to the Workshop
 
 This isn't a simple tutorial, this is the beginning of an adventure into the command center of an AI-powered enterprise!
 
@@ -11,28 +10,44 @@ In this hands-on session, you will rotate between key personas critical to deliv
 
 * As a **DevOps Practitioner or Site Reliability Engineer**, you will explore the capabilities of agentic AI to monitor your OpenShift cluster resources and interact with collaboration tools.
 
-* As a **technical decision maker or platform stakeholder**, you will monitor and analyze model usage across the cluster to understand cost, usage patterns, and business impact. 
+* As a **technical decision maker or platform stakeholder**, you will monitor and analyze model usage across the cluster to understand cost, usage patterns, and business impact.
 
 At the end, you will walk away with practical experience across the lifecycle of model deployment.
 
-== Workshop Agenda
+## 🪄 Customize The Instructions
 
-=== **Module 1:** Introduction to your environment and Models-as-a-Service Infrastructure
+The box at the top of the page allows you to load the docs with your environment's variables prefilled. Fill in the following fields and click **Save**:
+
+1. **User Name** — your assigned user (e.g. `user1`).
+2. **Password** — your lab password.
+3. **Cluster Domain** — the `apps.*` portion of your OpenShift domain (e.g. `apps.cluster-guid.guid.sandbox.opentlc.com`).
+
+The values are persisted in your browser's local storage. Click **Clear** to reset all saved values.
+
+After saving, you should see your username and password below:
+
+```bash
+<USER_NAME>
+<PASSWORD>
+```
+
+## Workshop Agenda
+
+### **Module 1:** Introduction to your environment and Models-as-a-Service Infrastructure
 As a developer, get acquainted with your OpenShift cluster environment and navigate to the OpenShift AI dashboard to view your model deployment and retrieve your endpoint and API token.
 
-=== **Module 2:** AI-Assisted Development
+### **Module 2:** AI-Assisted Development
 Set up OpenShift Dev Spaces, install an AI-powered code assistant, and connect it to your private MaaS model endpoint to enhance your coding workflow.
 
-=== **Module 3:** Game Time
+### **Module 3:** Game Time
 Build a simple game using AI assistance. Explore, experiment, and build confidence with AI-assisted coding through a fun, low-pressure project.
 
-=== **Module 4:** System Administration with Agentic AI
+### **Module 4:** System Administration with Agentic AI
 With the mindset of a site reliability engineer or DevOps practitioner, use Model Context Protocol (MCP) servers and Llama Stack to interact with your OpenShift cluster and Slack workspace using natural language.
 
-=== **Module 5:** Usage Analytics and Reporting
+### **Module 5:** Usage Analytics and Reporting
 Take on the role of a technical decision maker or platform stakeholder. Explore Grafana dashboards to monitor model usage, track costs, and understand the business impact of your AI services.
 
-== Workshop Environment
+## Workshop Environment
 
 For this workshop, you are in a shared OpenShift cluster environment with your own assigned user access. Each participant is sharing one model deployment.
-

@@ -1,6 +1,4 @@
-:imagesdir: ../assets/images
-[#model-analytics]
-= Usage Analytics and Reporting
+# Usage Analytics and Reporting
 
 In this module, you're stepping into the role of a technical decision maker or platform stakeholder - someone responsible not just for building AI services, but for understanding and reporting on their business impact.
 
@@ -12,9 +10,9 @@ You've deployed, exposed, and consumed a model. Now it's time to ask:
 
 Let's walk through how to leverage a Grafana dashboard and platform level metrics from the Prometheus observability stack to answer those questions.
 
-== Why This Matters
+## Why This Matters
 
-As AI adoption grows, visibility is critical. Organizations need to track: 
+As AI adoption grows, visibility is critical. Organizations need to track:
 
 * Model/API usage by team or model
 * Call volume over time
@@ -25,33 +23,30 @@ As AI adoption grows, visibility is critical. Organizations need to track:
 This insight enables:
 
 * Cost attribution (per team, per model, per environment)
-
 * Capacity planning (predict future infrastructure scaling needs)
-
 * Understanding ROI for AI workloads
 
-[#analytics-overview]
-== Check Model Usage
+## Check Model Usage
 
 * Go to the `Grafana` application from your cluster's navigation menu:
 
-image::grafana-app.png[]
+![Grafana app](images/grafana-app.png)
 
 * Select `grafana` from the dashboard page.
 
-image::dashboards-grafana.png[]
+![Dashboards Grafana](images/dashboards-grafana.png)
 
 * Select `MaaS Token Metrics Dashboard`
 
-image::maas-dashboard.png[]
+![MaaS Dashboard](images/maas-dashboard.png)
 
 Grafana has access to view all user metrics, so you will see other users in the dashboard stats in addition to yourself (assuming other users in the cluster have used the model at this point in the workshop!).
 
 You may filter information based on user, model (we only have one in this workshop), as well as time frame.
 
-image::use-grafana-db.png[]
+![Using Grafana Dashboard](images/use-grafana-db.png)
 
-=== Understanding the data
+### Understanding the data
 
 **Total Authorized Hits**
 
@@ -79,11 +74,11 @@ Top users based on cost, as determined by tier pricing.
 
 **Detailed Metrics Table**
 
-Dive into the details of each user in this table. 
+Dive into the details of each user in this table.
 
-== Using the data
+## Using the data
 
-In a dashboard like this (you can create your own based on your organization's needs), you can view the statistics of any model you have deployed in use and monitor their usage over time. 
+In a dashboard like this (you can create your own based on your organization's needs), you can view the statistics of any model you have deployed in use and monitor their usage over time.
 
 This helps you monitor how your AI service is actually being used by your teams.
 

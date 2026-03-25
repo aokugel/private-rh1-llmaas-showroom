@@ -1,6 +1,4 @@
-:imagesdir: ../assets/images
-[#closing-summary]
-= Closing Summary
+# Closing Summary
 
 Over the course of this hands-on workshop, you experienced how generative AI and agentic systems can be:
 
@@ -11,10 +9,6 @@ Over the course of this hands-on workshop, you experienced how generative AI and
 
 All within an enterprise-ready OpenShift AI environment.
 
-== What's next
+## What's next
 
-Learn more in our `Resources` section.
-
-
-
-
+Learn more in our [Resources](module-08-resources.md) section.
